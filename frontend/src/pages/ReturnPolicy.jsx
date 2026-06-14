@@ -15,31 +15,66 @@ const ReturnPolicy = () => {
   return (
     <div style={textualStyle}>
       <h2 style={{ color: '#fff', marginBottom: '20px', borderBottom: '1px solid rgba(255,255,255,0.1)', paddingBottom: '15px' }}>
-        Return & Refund Policy
+        Return, Refund & Exchange Policy
       </h2>
-      
+
       <p style={{ marginBottom: '20px' }}>
-        At ShopNest, we proudly stand behind the quality of our merchandise. If for any reason you are completely disastified with your purchase, you may securely initiate a return within 30 days of receiving your order.
+        At <strong style={{ color: '#fff' }}>MyFrido</strong>, we want you to love every ergonomic product you buy.
+        If something isn&apos;t right, our 7-day easy returns and exchange policy is designed to be simple and hassle-free.
       </p>
 
-      <h4 style={{ color: '#f97316', marginTop: '25px', marginBottom: '10px' }}>1. Eligibility for Returns</h4>
+      <h4 style={{ color: '#f97316', marginTop: '25px', marginBottom: '10px' }}>1. Return & Exchange Timeframe</h4>
       <p style={{ marginBottom: '15px' }}>
-        To be eligible for a return, the item must be completely unused, housed in the same absolute condition that it was received, and maintained within its original factory packaging. Receipts or proof of purchase mappings are strictly required.
+        You have a <strong style={{ color: '#fff' }}>7-day window from the date of delivery</strong> to initiate a return,
+        refund, or exchange. Requests made after this period cannot be processed.
       </p>
 
-      <h4 style={{ color: '#f97316', marginTop: '25px', marginBottom: '10px' }}>2. Refund Processing</h4>
+      <h4 style={{ color: '#f97316', marginTop: '25px', marginBottom: '10px' }}>2. Eligibility Conditions</h4>
+      <ul style={{ marginBottom: '15px', paddingLeft: '20px' }}>
+        <li>Products must be unused and returned in their original condition and packaging.</li>
+        <li>Items showing signs of wear, damage, or use cannot be accepted for return or exchange.</li>
+        <li>Proof of purchase (order ID or invoice) is required for all return requests.</li>
+        <li>One-time exchange is allowed per order. Once an item has been exchanged, it cannot be returned again.</li>
+      </ul>
+
+      <h4 style={{ color: '#f97316', marginTop: '25px', marginBottom: '10px' }}>3. How to Initiate a Return or Exchange</h4>
+      <ol style={{ marginBottom: '15px', paddingLeft: '20px' }}>
+        <li>Fill out the return request form on our website or contact customer support.</li>
+        <li>Our team will call you to understand the issue and guide you through the next steps.</li>
+        <li>Once approved, we arrange a reverse pickup from your doorstep (subject to pin code availability).</li>
+      </ol>
+
+      <h4 style={{ color: '#f97316', marginTop: '25px', marginBottom: '10px' }}>4. Refund Processing</h4>
       <p style={{ marginBottom: '15px' }}>
-        Once your return is physically received and internally inspected, an immediate email protocol will fire notifying you of the approval status. Approved refunds will cleanly propagate to your original designated Razorpay gateway endpoint within 5-7 business working days naturally.
+        Refunds are processed within <strong style={{ color: '#fff' }}>7–10 working days</strong> after your return
+        is approved and the product is picked up. The amount will be credited to your original payment method.
+        Processing times may vary depending on your bank or payment provider.
       </p>
 
-      <h4 style={{ color: '#f97316', marginTop: '25px', marginBottom: '10px' }}>3. Exempted Output Goods</h4>
+      <h4 style={{ color: '#f97316', marginTop: '25px', marginBottom: '10px' }}>5. Order Cancellation</h4>
       <p style={{ marginBottom: '15px' }}>
-        Certain explicit categories such as perishable items, custom software, digital media, or physically tampered items are heavily restricted and do not qualify for any standard refund sequence.
+        You may cancel an order before it has been shipped. Once dispatched, cancellation is not possible —
+        you may instead request a return within the 7-day window after delivery.
       </p>
 
-      <h4 style={{ color: '#f97316', marginTop: '25px', marginBottom: '10px' }}>4. Shipping Transit Costs</h4>
+      <h4 style={{ color: '#f97316', marginTop: '25px', marginBottom: '10px' }}>6. Exclusions</h4>
+      <ul style={{ marginBottom: '15px', paddingLeft: '20px' }}>
+        <li>Return and exchange conditions do not apply to Frido Mobility products.</li>
+        <li>Orders placed through third-party marketplaces (Amazon, CRED, etc.) must be returned via the original platform.</li>
+        <li>Products returned beyond the 7-day period or in used/damaged condition will not be accepted.</li>
+      </ul>
+
+      <h4 style={{ color: '#f97316', marginTop: '25px', marginBottom: '10px' }}>7. Contact Us</h4>
+      <p style={{ marginBottom: '8px' }}>
+        <strong style={{ color: '#fff' }}>Customer Support:</strong>{' '}
+        <a href="mailto:help@myfrido.com" style={{ color: '#f97316' }}>help@myfrido.com</a>
+      </p>
+      <p style={{ marginBottom: '8px' }}>
+        <strong style={{ color: '#fff' }}>Phone / WhatsApp:</strong> +91 74984 76544 (Mon–Sat, 10am–7pm)
+      </p>
       <p>
-        You will actively remain strictly responsible for covering your own outbound logistical shipping rates associated with returning the item. Restocking fees may conditionally apply.
+        <strong style={{ color: '#fff' }}>Registered Address:</strong> Arcatron Mobility Pvt Ltd, 403/B, 4th Floor,
+        Amar Tech Park, Patil Nagar, Balewadi, Pune, Maharashtra 411045, India
       </p>
     </div>
   );

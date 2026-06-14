@@ -19,51 +19,51 @@ const importData = async () => {
     
     const adminUser = await User.create({
       name: 'Admin User',
-      email: 'admin@shopnest.com',
+      email: 'admin@myfrido.com',
       password: hashedPassword,
       role: 'admin'
     });
 
     const products = [
       {
-        name: 'Wireless Noise-Cancelling Headphones',
-        description: 'Immersive sound experience with advanced active noise cancellation.',
-        price: 299.99,
-        category: 'Electronics',
-        stock: 15,
-        imageUrl: 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080',
+        name: 'Frido Ultimate Pro Seat Cushion',
+        description: 'Premium orthopedic memory foam seat cushion designed for tailbone, coccyx, hip, and lower back pain relief. Perfect for office chairs and car seats.',
+        price: 1850.00,
+        category: 'Seating',
+        stock: 25,
+        imageUrl: 'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080',
+        ratings: 4.6,
+        numReviews: 128
+      },
+      {
+        name: 'Frido Ergonomic Lumbar Support Pillow',
+        description: 'Premium lumbar support memory foam pillow for office chairs. Designed to improve posture, provide back pain relief, and ensure day-long sitting comfort.',
+        price: 1499.00,
+        category: 'Seating',
+        stock: 35,
+        imageUrl: '/lumbar_support_pillow.png',
         ratings: 4.8,
-        numReviews: 24
+        numReviews: 142
       },
       {
-        name: 'Minimalist Modern Chair',
-        description: 'A stylish and comfortable addition to any contemporary living room.',
-        price: 150.00,
-        category: 'Furniture',
-        stock: 30,
-        imageUrl: 'https://images.unsplash.com/photo-1505843490538-5133c6c7d0e1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080',
-        ratings: 4.2,
-        numReviews: 12
+        name: 'Frido Comfort Insoles',
+        description: 'Everyday dual-gel insoles with arch support. Reduces pressure on heels and feet, making walking and standing extremely comfortable.',
+        price: 599.00,
+        category: 'Footwear',
+        stock: 100,
+        imageUrl: 'https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080',
+        ratings: 4.4,
+        numReviews: 210
       },
       {
-        name: 'Professional DSLR Camera',
-        description: 'Capture stunning moments with high-resolution clarity and speed.',
-        price: 1199.99,
-        category: 'Electronics',
-        stock: 8,
-        imageUrl: 'https://images.unsplash.com/photo-1516035069371-29a1b244cc32?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080',
-        ratings: 4.9,
-        numReviews: 50
-      },
-      {
-        name: 'Classic White Sneakers',
-        description: 'Versatile and comfortable, a staple for any casual outfit.',
-        price: 85.00,
-        category: 'Clothing',
+        name: 'Frido Orthotics Posture Corrector',
+        description: 'Premium lightweight posture corrector belt for men and women. Helps align your shoulders and spine for a healthier posture.',
+        price: 899.00,
+        category: 'Orthotics',
         stock: 50,
-        imageUrl: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080',
-        ratings: 4.5,
-        numReviews: 89
+        imageUrl: 'https://images.unsplash.com/photo-1518611012118-696072aa579a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080',
+        ratings: 4.3,
+        numReviews: 76
       }
     ];
 
